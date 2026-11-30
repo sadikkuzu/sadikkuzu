@@ -19,11 +19,11 @@ repos:
     hooks:
     -   id: actionlint
 -   repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
     -   id: check-github-workflows
 -   repo: https://github.com/woodruffw/zizmor-pre-commit
-    rev: v1.31.1
+    rev: v1.33.1
     hooks:
     -   id: zizmor
 -   repo: https://github.com/gitleaks/gitleaks
