@@ -8,9 +8,9 @@
 
 #### 🔭 &nbsp; Check out my recent followers
 
+- [ [ShiKongxc](https://github.com/ShiKongxc)  ]
 - [ [metehandghn](https://github.com/metehandghn) Metehan Dağhan ]
 - [ [vitor1914](https://github.com/vitor1914) Israel Garajau ]
-- [ [Ari4ka](https://github.com/Ari4ka)  ]
 - [ [alztrk](https://github.com/alztrk) Alican Öztürk ]
 - [ [ArshiaIlaty](https://github.com/ArshiaIlaty) Arshia Ilaty ]
 - [ [ReazGan](https://github.com/ReazGan) Rıza Baran Ayaztaş ]
