@@ -25,7 +25,7 @@
 
 #### ⭐ Recent stars
 
-- [omacom/omarchy](https://github.com/omacom/omarchy) - Beautiful, Modern &amp; Opinionated Linux (3 days ago)
+- [omacom/omarchy](https://github.com/omacom/omarchy) - Beautiful, Modern &amp; Opinionated Linux (4 days ago)
 - [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) - Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community. (1 week ago)
 - [leanprover-community/mathematics_in_lean](https://github.com/leanprover-community/mathematics_in_lean) - The user home repository for the Mathematics in Lean tutorial. (1 week ago)
 - [diggerhq/digger](https://github.com/diggerhq/digger) - Digger is an open source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline ⚡️   (1 week ago)
