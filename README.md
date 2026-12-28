@@ -8,6 +8,7 @@
 
 #### 🔭 &nbsp; Check out my recent followers
 
+- [ [Icaro0310](https://github.com/Icaro0310) Ícaro Galvão do Nascimento ]
 - [ [alaesic](https://github.com/alaesic) Alae-Eddine ]
 - [ [ShiKongxc](https://github.com/ShiKongxc)  ]
 - [ [metehandghn](https://github.com/metehandghn) Metehan Dağhan ]
@@ -17,7 +18,6 @@
 - [ [ReazGan](https://github.com/ReazGan) Rıza Baran Ayaztaş ]
 - [ [HuckleR2003](https://github.com/HuckleR2003) Marcin &#34;HuckleR&#34; Firmuga ]
 - [ [Dvurechensky](https://github.com/Dvurechensky) Dvurechensky ]
-- [ [sifynj](https://github.com/sifynj)  ]
 
 #### 🚀 &nbsp; Open source projects I've contributed to
 1. [**rtk-ai/rtk**](https://github.com/rtk-ai/rtk/commits?author=sadikkuzu) [![](https://img.shields.io/github/stars/rtk-ai/rtk?style=social)](https://github.com/rtk-ai/rtk/stargazers) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies (7 months ago)
