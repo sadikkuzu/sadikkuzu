@@ -25,8 +25,8 @@
 
 #### ⭐ Recent stars
 
-- [kimwalisch/primesieve](https://github.com/kimwalisch/primesieve) - 🚀 Fast prime number generator (5 days ago)
-- [AndrewVSutherland/alpoge-anon-claude](https://github.com/AndrewVSutherland/alpoge-anon-claude) - Lean proofs of statements published by Levent Alpöge on December 7, attributed to Alpöge, an anonymous collaborator, and Claude (5 days ago)
+- [kimwalisch/primesieve](https://github.com/kimwalisch/primesieve) - 🚀 Fast prime number generator (6 days ago)
+- [AndrewVSutherland/alpoge-anon-claude](https://github.com/AndrewVSutherland/alpoge-anon-claude) - Lean proofs of statements published by Levent Alpöge on December 7, attributed to Alpöge, an anonymous collaborator, and Claude (6 days ago)
 - [anthropics/rattle](https://github.com/anthropics/rattle) (1 week ago)
 - [omacom/omarchy](https://github.com/omacom/omarchy) - Beautiful, Modern &amp; Opinionated Linux (2 weeks ago)
 - [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) - Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community. (2 weeks ago)
